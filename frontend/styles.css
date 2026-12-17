@@ -623,3 +623,54 @@ textarea:disabled::placeholder {
         padding-inline: 12px;
     }
 }
+
+/* Color-coded screenshot verdicts */
+
+.verdict-banner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.verdict-icon {
+    font-size: 1.8rem;
+    font-weight: 700;
+    flex-shrink: 0;
+    color: inherit;
+}
+
+.verdict-text {
+    font-weight: 700;
+}
+
+.verdict-danger {
+    color: #c62828;
+}
+
+.verdict-warning {
+    color: #b45309;
+}
+
+.verdict-caution {
+    color: #856404;
+}
+
+.verdict-safe {
+    color: #15803d;
+}
+
+.verdict-neutral {
+    color: #475569;
+}
+
+.verdict-explanation {
+    color: #171717;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
